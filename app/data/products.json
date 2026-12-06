@@ -1,0 +1,22 @@
+[
+    {
+        "id" : 1,
+        "name" : "Brosse à dent",
+        "description" : "Brosse à dent Colgate",
+        "price" : 650,
+        "stock" : 120,
+        "category" : "toilette",
+        "is_available" : true,
+        "created_at" : "2026-12-06"
+    },
+    {
+        "id" : 2,
+        "name" : "Chaussure de sécurité",
+        "description" : "Chaussure d'équipement de protection individuelle",
+        "price" : 9000,
+        "stock" : 40,
+        "category" : "sécurité",
+        "is_available" : true,
+        "created_at" : "2026-12-06"
+    }
+]

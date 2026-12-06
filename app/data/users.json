@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "username": "Renel",
+    "email": "ntouzooetiennerenel@gmail.com",
+    "hashed_password": "$argon2id$v=19$m=65536,t=3,p=4$fzLVAzy1a9rVP6tCjnPupg$k2VULPEGjeoD/91OIFM3iCwSKJErUXtOuyGJJs0nNVo"
+  },
+  {
+    "id": 2,
+    "username": "Darrell",
+    "email": "jeandelordarrelle@gmail.com",
+    "hashed_password": "$argon2id$v=19$m=65536,t=3,p=4$Yyq/1MCHZQBcTAasnM0kVg$F+Y10Lt8OYqQO439Gqoj7LqCcLekEO/aIZEo/wdagCQ"
+  }
+]
